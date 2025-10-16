@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOGO Offer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="product-card">
+        <h1>YAY! It's BOGO</h1>
+
+        <div class="option-container">
+            <div class="option-box" data-price="10.00" data-units="1">
+                <div class="option-header">
+                    <input type="radio" name="product_option" id="option1" class="hidden-radio">
+                    <div class="custom-radio">
+                        <div class="dot"></div>
+                    </div>
+                    <div class="option-info">
+                        <strong>1 Unit</strong> <span class="discount-tag">10% Off</span>
+                        <div class="sub-text">Standard Price</div>
+                    </div>
+                    <div class="price-section">
+                        <div class="current-price">$10.00 USD</div>
+                        <div class="original-price">$24.00 USD</div>
+                    </div>
+                </div>
+                <div class="details-content">
+                </div>
+            </div>
+
+            <div class="option-box selected" data-price="18.00" data-units="2">
+                <div class="popular-tag">MOST POPULAR</div>
+                <div class="option-header">
+                    <input type="radio" name="product_option" id="option2" class="hidden-radio" checked>
+                    <div class="custom-radio">
+                        <div class="dot"></div>
+                    </div>
+                    <div class="option-info">
+                        <strong>2 Unit</strong> <span class="discount-tag">20% Off</span>
+                    </div>
+                    <div class="price-section">
+                        <div class="current-price">$18.00 USD</div>
+                        <div class="original-price">$24.00 USD</div>
+                    </div>
+                </div>
+                <div class="details-content">
+                </div>
+            </div>
+
+            <div class="option-box" data-price="24.00" data-units="3">
+                <div class="option-header">
+                    <input type="radio" name="product_option" id="option3" class="hidden-radio">
+                    <div class="custom-radio">
+                        <div class="dot"></div>
+                    </div>
+                    <div class="option-info">
+                        <strong>3 Unit</strong> <span class="discount-tag">30% Off</span>
+                    </div>
+                    <div class="price-section">
+                        <div class="current-price">$24.00 USD</div>
+                        <div class="original-price">$24.00 USD</div>
+                    </div>
+                </div>
+                <div class="details-content">
+                </div>
+            </div>
+        </div>
+
+        <div class="summary-section">
+            <span class="delivery">Free Delivery</span>
+            <span class="total-price" id="total-price-display">Total : $18.00 USD</span>
+        </div>
+
+        <button class="add-to-cart-btn">
+            + Add to Cart
+        </button>
+
+        <div class="footer-powered">
+            @ Powered by Pumper
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html> 
